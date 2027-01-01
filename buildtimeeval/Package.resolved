@@ -1,5 +1,5 @@
 {
-  "originHash" : "c286db4793ee81ba9ef0c2c7f3dddadc5bfec6003b6466b702ca69ea33fe98cf",
+  "originHash" : "49c14694c495dd64cac4049dbcb019a3e5e928c6d49adae89faee882d36761b1",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -258,8 +258,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/vapor/vapor.git",
       "state" : {
-        "revision" : "33e61d0a02a9ddc9f025f8398a0dc24774f6cbe1",
-        "version" : "4.122.2"
+        "revision" : "cf69b535b3d5ba6c50920d9470d304cfac409899",
+        "version" : "4.122.4"
       }
     },
     {
